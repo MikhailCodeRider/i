@@ -1,5 +1,4 @@
-// RU/EN texts + emojis + photo list.
-// About uses your chosen #3 variant; emojis kept as provided.
+// RU/EN texts, emojis and photo list.
 const TEXTS = {
   RU: {
     title: " Михаил в Берлине 🇩🇪 — моя рубашка на тебе сидит лучше ❤️",
